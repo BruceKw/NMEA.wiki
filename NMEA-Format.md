@@ -9,7 +9,7 @@
 * **문장 ID**: 데이터 종류(세글자)
 * **데이터 필드**: 특정 정보를 쉼표(,)로 구별
 * **체크썸**: *로 시작하는 체크섬 값, 데이터 무결성 검증
-* < CR >< LF >를 붙임
+* **< CR >< LF >**: 개행문자
 
 * [예시]
 ![image](https://github.com/user-attachments/assets/7a4ddc5a-26e0-432d-810e-c7ae6cf0b00d)
