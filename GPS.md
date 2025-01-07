@@ -1,3 +1,3 @@
 wiki about GPS info
 
-write for gwangryeol.kwak
+written by gwangryeol.kwak
